@@ -1,0 +1,20 @@
+GUÍA DE CUADRILLAS, TURNOS Y CAPACITACIÓN (documento simulado)
+
+1. Tipos de cuadrilla
+Hay cuatro tipos: reactivas, intermedias, de plan de seguridad y soldadores.
+Las intermedias y las de plan de seguridad se pueden activar como cuadrilla de enlace, de trocha o reactiva, según la necesidad del día.
+Los soldadores hacen las soldaduras aluminotérmicas y eléctricas.
+
+2. Turnos
+Hay dos turnos, Turno 1 y Turno 2, con sistema 7x7. La semana de turno va de jueves a miércoles.
+El turno se define por persona y no por cuadrilla: dos jefes de grupo del mismo turno pueden estar en cuadrillas distintas.
+
+3. Capacitación de los jefes de grupo
+La capacitación se hace en terreno, dividida en Zona Alta y Zona Baja.
+Cada jefe de grupo sin capacitar recibe dos visitas: una al inicio de su turno y otra cuando vuelve del descanso, para resolver las dudas que aparecieron con el uso.
+
+4. Estados de adopción
+Lo domina: usa el formulario digital sin ayuda.
+Le falta poco: lo usa, pero todavía comete errores menores.
+Necesita acompañamiento: requiere apoyo para completarlo.
+Le falta inducción: todavía no recibe la capacitación.

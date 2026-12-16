@@ -1,0 +1,24 @@
+PROCEDIMIENTO DE REVISIÓN DE PLANILLAS (documento simulado)
+
+1. Qué planillas existen
+De la base de datos de los formularios se exporta un Excel con dos hojas: Trabajos y Materiales. Ambas se relacionan por el número de orden de trabajo (OT).
+
+2. Hoja Trabajos
+Tiene una fila por OT, con fecha de inicio y término, cuadrilla, jefe de grupo, kilómetro de inicio y de término, ramal, estación, número de enlace y descripción de la falla.
+El número de enlace puede quedar vacío cuando el trabajo no se hizo en un enlace.
+
+3. Hoja Materiales
+Tiene una fila por cada material usado en una OT, con su cantidad. Una misma OT puede tener varias filas.
+Según el material se registra además el lado, el largo del perno en pulgadas, el tipo de tirafondo o el tipo de grasa.
+
+4. Criterio para buscar por kilómetro
+Un trabajo pertenece a un rango de kilómetros cuando su kilómetro de inicio está dentro del rango, aunque termine fuera de él.
+
+5. Inconsistencias que se deben revisar
+Materiales cargados a una OT que no existe en la hoja Trabajos.
+Trabajos que no tienen ningún material registrado.
+Trabajos con kilómetro de término menor que el kilómetro de inicio.
+Cuando se encuentra una inconsistencia, el digitador la corrige en la aplicación, desde el computador, y no directamente en la planilla exportada.
+
+6. Uso de la planilla para el informe diario
+El informe diario se llena con los registros exportados: cada trabajo va en la hoja del día que corresponde a su fecha de inicio, y los días sin trabajos quedan en blanco.

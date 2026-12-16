@@ -1,0 +1,16 @@
+GUÍA DE REGISTRO DE FALLAS EN LA VÍA (documento simulado)
+
+1. Para qué se registra
+El registro permite saber qué fallas se repiten, en qué ramal, estación y kilómetro, y cuál es su causa. Antes esa información quedaba en hojas de papel y era difícil de analizar. Ahora queda en una base de datos que se puede consultar.
+
+2. Descripción de la falla
+La falla se selecciona de una lista y no se escribe a mano. Así todos usan el mismo nombre y después se pueden contar.
+Las opciones de la planilla son: falta de lubricación en cambio, tirafondo faltante, placa fisurada, eclisa suelta, riel con desgaste y durmiente quebrado.
+
+3. Los cinco porqués
+Después de la descripción hay cinco campos llamados "¿Por qué?". Cada respuesta explica la anterior, hasta llegar a la causa de fondo.
+Se parte preguntando por qué ocurrió la falla, y luego por qué ocurrió esa causa. No se debe repetir la misma respuesta en dos campos.
+
+4. Datos que acompañan a la falla
+Cada falla se registra con su OT, fecha, ramal, estación, kilómetro de inicio y de término, cuadrilla y jefe de grupo. Si ocurrió en un enlace, se agrega el número de enlace.
+Los materiales usados en la reparación se registran por separado, con su cantidad, en la misma OT.

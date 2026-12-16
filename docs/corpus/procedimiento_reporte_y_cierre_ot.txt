@@ -1,0 +1,34 @@
+PROCEDIMIENTO DE REPORTE, CORRECCIÓN Y CIERRE DE LA OT (documento simulado)
+
+1. Responsables
+Jefe de grupo: llena el formulario en terreno, lo envía y lo sincroniza.
+Digitador o encargado de oficina: corrige los formularios desde el computador y carga la información en SAP para cerrar la orden de trabajo (OT).
+Programadora del mandante: revisa el reporte y autoriza continuar con los siguientes trabajos.
+Soporte del sistema: mantiene los formularios, las plantillas y el envío automático de los reportes.
+
+2. Qué pasa después de enviar el formulario
+Paso 1: al sincronizarse el formulario, la aplicación manda un Excel por correo.
+Paso 2: un programa lee ese correo de forma automática, extrae los datos y agrega la firma.
+Paso 3: el programa transforma el Excel en un PDF con el formato del mandante y lo guarda en una carpeta compartida.
+Paso 4: el PDF se envía por WhatsApp al jefe de grupo.
+El jefe de grupo no tiene que descargar ni convertir nada.
+
+3. Cómo se corrige un error
+El jefe de grupo no puede editar un formulario que ya envió. Tendría que llenarlo de nuevo, pero esa no es la opción principal.
+Lo correcto es avisar al digitador o encargado de oficina, indicando la OT y el campo equivocado. Él lo edita en la aplicación desde el computador, que tiene funciones que no están en el celular.
+
+4. Cierre de la OT
+La oficina puede obtener el reporte de tres formas:
+- Revisarlo directamente en la aplicación, desde el computador.
+- Abrirlo en la carpeta compartida donde quedan los PDF ya convertidos.
+- Recibirlo por WhatsApp, reenviado por el mismo personal de terreno.
+Con el reporte, la programadora del mandante autoriza los siguientes trabajos, y el digitador sube el PDF y las fotos a SAP para cerrar la OT.
+
+5. Qué entrega el sistema
+Entrega dos cosas: una base de datos con todos los registros, que sirve para consultar y analizar, y reportes personalizados con el mismo formato del mandante.
+
+6. Problemas frecuentes
+Si no se puede enviar el formulario, revise que los campos obligatorios estén completos.
+Si el reporte no llega por WhatsApp, revise primero que el formulario esté sincronizado con conexión a internet.
+Si ya está sincronizado y no llega, avise al soporte con la OT, la fecha y una captura de pantalla.
+Si el reporte llega con celdas vacías o dañado, el problema puede estar en la plantilla: avise al soporte.

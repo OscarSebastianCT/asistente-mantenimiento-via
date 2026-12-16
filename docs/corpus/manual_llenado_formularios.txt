@@ -1,0 +1,33 @@
+MANUAL DE LLENADO DE FORMULARIOS DIGITALES DE TERRENO (documento simulado)
+
+1. Por qué se reemplaza el papel
+Los jefes de grupo llenan muchos documentos en terreno. En papel se equivocan, les falta un campo, la letra no se entiende, o la hoja se arruga, se ensucia o se rompe.
+Por eso se usa una aplicación de formularios digitales, que permite llenar los mismos documentos desde una tablet o celular.
+
+2. Ventajas del formulario digital
+Obliga a completar todos los campos obligatorios antes de enviar.
+La letra siempre es legible, porque el texto queda escrito en computador.
+El reporte sale con el mismo formato que pide el mandante.
+Toda la información queda en una base de datos, que sirve para el análisis de fallas.
+
+3. Formularios disponibles
+Son siete: Pauta de Ejecución de Soldaduras Aluminotérmicas, Pauta de Ejecución de Soldaduras Eléctricas, Pauta de Mantenimiento Liviano de Enlaces, Recepción de Trabajos de Emergencia, Verificación de Fallas por Riel Quebrado, Análisis de Fallas en Vías y Protocolo de Recepción de Geometría de Vía.
+
+4. Superformulario o formulario unificado
+Es un solo formulario que reúne los siete. Los datos que se repiten, como la OT, la fecha y la ubicación, se escriben una sola vez y sirven para todos.
+Incluye también las actividades, las horas hombre (HH) y los materiales usados.
+
+5. Cómo se llena en terreno
+Paso 1: el jefe de grupo abre el superformulario al terminar el trabajo.
+Paso 2: completa la OT, la fecha, el ramal, la estación y el kilómetro de inicio y de término.
+Paso 3: elige el tipo de trabajo y completa su pauta, con las fotos de antes y después.
+Paso 4: registra los materiales y las horas hombre.
+Paso 5: revisa los datos y selecciona Enviar. Es importante revisar antes, porque después de enviar no puede editarlo.
+
+6. Trabajo sin señal y sincronización
+El formulario se puede llenar sin internet, algo habitual en tramos alejados de la vía. Al seleccionar Enviar queda guardado en el dispositivo.
+El jefe de grupo tiene la obligación de sincronizar cuando recupere la conexión. Hasta que no sincronice, la oficina no recibe el formulario y no se genera el reporte.
+No se debe desinstalar la aplicación ni cerrar la sesión con formularios sin sincronizar, porque se puede perder la información.
+
+7. Usuario personal
+Cada jefe de grupo tiene su propio usuario y no debe compartir su clave, porque el formulario queda registrado a su nombre.
