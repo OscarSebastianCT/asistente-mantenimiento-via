@@ -1,0 +1,28 @@
+# Versiones fijas: son las mismas con las que pasaron las pruebas
+
+# --- LangChain -----------------------------------------------------------------
+langchain-core==1.9.5            # Prompts, Runnables (LCEL), mensajes, herramientas (@tool)
+langchain-classic==1.1.0         # AgentExecutor y create_tool_calling_agent (los de clase)
+langchain-text-splitters==1.2.0  # RecursiveCharacterTextSplitter, MarkdownHeaderTextSplitter
+langchain-google-genai==4.6.0    # ChatGoogleGenerativeAI y GoogleGenerativeAIEmbeddings (Gemini)
+google-genai==3.10.0             # SDK de Gemini (de aquí salen sus errores)
+langchain-chroma==1.2.0          # Integración de Chroma como vector store
+chromadb==1.5.9                  # Motor de la base vectorial
+
+# --- API -------------------------------------------------------------------------
+fastapi==0.168.1
+uvicorn[standard]==0.57.0
+pydantic==2.14.4
+
+# --- Planillas -------------------------------------------------------------------
+pandas==3.1.2                    # Consultas sobre el Excel
+openpyxl==3.1.5                  # Para que pandas lea .xlsx
+pypdf==7.4.0                     # Lee los PDF del corpus
+
+# --- Utilidades ------------------------------------------------------------------
+python-dotenv==1.2.4             # Lee el archivo .env
+
+# --- Pruebas ---------------------------------------------------------------------
+pytest==9.2.0
+httpx==0.29.0                    # Cliente HTTP
+httpx2==2.18.1                   # Cliente HTTP que usa el SDK de Gemini
