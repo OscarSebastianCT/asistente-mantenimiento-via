@@ -1,0 +1,12 @@
+[
+  {"id": 1, "pregunta": "¿Cuántas OT se realizaron en la estación Conchi?", "esperado": 24},
+  {"id": 2, "pregunta": "¿Cuántas OT hizo la Cuadrilla 2 en el ramal Principal Baja?", "esperado": 13},
+  {"id": 3, "pregunta": "¿Cuántos pernos se usaron en el ramal RPAMPA en octubre de 2026?", "esperado": 21},
+  {"id": 4, "pregunta": "¿Cuántos tirafondos se usaron en la estación Cerritos?", "esperado": 50},
+  {"id": 5, "pregunta": "¿Cuántos trabajos hizo Marta Godoy en la estación O'Higgins en noviembre de 2026?", "esperado": 4},
+  {"id": 6, "pregunta": "¿Cuántas fallas de eclisa suelta hubo en noviembre de 2026?", "esperado": 12},
+  {"id": 7, "pregunta": "¿Cuántos trabajos hay en el km 125?", "esperado": 2},
+  {"id": 8, "pregunta": "¿En qué estación se usaron más durmientes y cuántos fueron?", "esperado": 16},
+  {"id": 9, "pregunta": "¿Cuántos durmientes se usaron en noviembre de 2026?", "esperado": 39, "conversacion": "eval-memoria"},
+  {"id": 10, "pregunta": "¿y en octubre?", "esperado": 9, "conversacion": "eval-memoria"}
+]

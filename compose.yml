@@ -1,0 +1,32 @@
+name: mantenimiento-via
+
+services:
+  api: # el agente, el RAG y las planillas
+    build: .
+    env_file: .env # la llave entra aquí, nunca dentro de la imagen
+    ports:
+      - "8000:8000" # puerto de tu PC : puerto del contenedor
+    volumes:
+      - indice:/app/chroma_db # el vector store se mantiene aunque se borre el contenedor
+      - ./logs:/app/logs # para ver los registros desde el PC
+      - ./data:/app/data:ro
+      - ./docs/corpus:/app/docs/corpus:ro
+    healthcheck: # pregunta a /salud para saber si la API ya está lista
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8000/salud')"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+      start_period: 120s # la primera vez demora porque indexa los documentos
+
+  interfaz: # la página web
+    build: ./frontend
+    environment:
+      API_URL: http://api:8000 # dentro de Docker la API se llama "api"
+    ports:
+      - "8080:8000"
+    depends_on:
+      api:
+        condition: service_healthy # espera a que la API esté lista
+
+volumes:
+  indice:

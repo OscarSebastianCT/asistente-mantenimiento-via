@@ -1,0 +1,12 @@
+[
+  {"id": 1, "pregunta": "¿Cuántos tirafondos se usaron en noviembre de 2026?", "esperado": 175},
+  {"id": 2, "pregunta": "¿Qué materiales se usaron en la OT 4500102?", "esperado": {"Perno": 8, "Eclisa": 2, "Riel": 2}},
+  {"id": 3, "pregunta": "¿Qué fallas se trabajaron entre el km 120 y el km 130?", "esperado": 10},
+  {"id": 4, "pregunta": "¿Cuántos trabajos hizo Pablo Rojas en noviembre de 2026?", "esperado": 22},
+  {"id": 5, "pregunta": "¿Cuántos durmientes se usaron en octubre de 2026?", "esperado": 9},
+  {"id": 6, "pregunta": "¿Cuántos trabajos hizo la Cuadrilla 2 en octubre de 2026?", "esperado": 13},
+  {"id": 7, "pregunta": "¿Cuántas eclisas se usaron en noviembre de 2026?", "esperado": 33},
+  {"id": 8, "pregunta": "¿Cuánta grasa se usó en total?", "esperado": 32},
+  {"id": 9, "pregunta": "¿Qué materiales se usaron en la OT 9999999?", "esperado": "sin datos"},
+  {"id": 10, "pregunta": "¿Cuántos trabajos hizo Pedro Soto en noviembre de 2026?", "esperado": "sin datos"}
+]
