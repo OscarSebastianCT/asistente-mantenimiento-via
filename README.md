@@ -4,7 +4,7 @@ Servicio que responde preguntas en lenguaje natural sobre dos planillas Excel (t
 
 Todos los datos son simulados.
 
-**Video demostrativo:** PENDIENTE (pegar aquí el enlace)
+**Video demostrativo:** (https://www.youtube.com/watch?v=6XQdCumNTlY)
 
 ## Levantar con Docker (recomendado)
 
